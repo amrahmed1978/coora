@@ -1,0 +1,65 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تحديات جميع البطولات — Quiz Kora</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="watermark">amr ahmed</div>
+  <div id="ad-slot">مساحة إعلان صغيرة</div>
+
+  <div id="menu">
+    <h1>⚽ تحديات جميع البطولات</h1>
+    <div class="buttons">
+      <button id="start-btn">ابدأ التحدي (200 سؤال)</button>
+      <button id="reset-storage" title="يحذف كل التقدّم والأسئلة المخزنة">مسح الحفظ (إعادة تهيئة)</button>
+    </div>
+    <div class="note">التقدّم يُحفظ تلقائيًا — يمكنك الخروج والعودة لتكمل من حيث توقفت</div>
+  </div>
+
+  <div id="quiz" class="hidden">
+    <div id="topbar">
+      <div id="title">تحديات جميع البطولات</div>
+      <div id="controls">
+        <button id="back-btn">⬅ الرجوع للقائمة</button>
+        <button id="restart-btn" title="إعادة التحدي من البداية">🔁 إعادة التحدي</button>
+        <button id="theme-btn" title="تبديل خلفية">🎨 خلفية</button>
+      </div>
+    </div>
+
+    <div id="statusbar">
+      <div id="timer">الوقت: <span id="time">40</span>s</div>
+      <div id="score">النتيجة: <span id="score-val">0</span></div>
+      <div id="progress">السؤال <span id="current">0</span> من <span id="total">0</span></div>
+    </div>
+
+    <div id="progress-bar">
+      <div id="progress-fill"></div>
+    </div>
+
+    <div id="question-card">
+      <div id="question">سؤال هنا</div>
+      <div id="encourage" class="hidden"></div>
+      <div id="choices">
+        <button class="choice-btn" data-index="0"></button>
+        <button class="choice-btn" data-index="1"></button>
+        <button class="choice-btn" data-index="2"></button>
+        <button class="choice-btn" data-index="3"></button>
+      </div>
+    </div>
+
+    <div id="endbox" class="hidden">
+      <div id="endtext"></div>
+      <div class="endbuttons">
+        <button id="restart-end">أعد التحدي</button>
+        <button id="menu-end">القائمة الرئيسية</button>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
